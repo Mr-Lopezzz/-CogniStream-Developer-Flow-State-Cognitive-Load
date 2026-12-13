@@ -1,0 +1,601 @@
+developer_id,timestamp,event_type,duration_minutes,repository,source
+DEV001,2026-12-01T09:00:00,slack_message,2,data-pipeline,Slack
+DEV001,2026-12-01T09:12:00,coding,25,cognistream-api,VS Code
+DEV001,2026-12-01T09:30:00,coding,4,cognistream-api,GitHub
+DEV001,2026-12-01T09:35:00,slack_message,24,data-pipeline,Jira
+DEV001,2026-12-01T09:47:00,coding,10,cognistream-api,GitHub
+DEV001,2026-12-01T10:05:00,coding,6,cognistream-api,Slack
+DEV001,2026-12-01T10:13:00,coding,5,cognistream-dashboard,Slack
+DEV001,2026-12-01T10:26:00,code_review,25,cognistream-dashboard,VS Code
+DEV001,2026-12-01T10:43:00,coding,11,data-pipeline,Slack
+DEV001,2026-12-01T10:54:00,meeting,3,data-pipeline,GitHub
+DEV001,2026-12-01T11:08:00,break,29,cognistream-api,VS Code
+DEV001,2026-12-01T11:25:00,coding,22,cognistream-dashboard,GitHub
+DEV001,2026-12-01T11:41:00,coding,23,cognistream-dashboard,VS Code
+DEV001,2026-12-01T11:51:00,commit,9,cognistream-api,Jira
+DEV001,2026-12-01T12:08:00,coding,22,data-pipeline,GitHub
+DEV001,2026-12-01T12:23:00,code_review,26,cognistream-api,GitHub
+DEV001,2026-12-01T12:29:00,code_review,14,cognistream-dashboard,VS Code
+DEV001,2026-12-01T12:40:00,ci_alert,20,data-pipeline,Slack
+DEV001,2026-12-01T12:51:00,slack_message,14,data-pipeline,Jira
+DEV001,2026-12-01T13:00:00,coding,9,data-pipeline,Slack
+DEV001,2026-12-01T13:18:00,ci_alert,14,cognistream-dashboard,GitHub
+DEV001,2026-12-01T13:27:00,commit,4,cognistream-api,VS Code
+DEV001,2026-12-01T13:36:00,slack_message,27,data-pipeline,Jira
+DEV001,2026-12-01T13:43:00,coding,21,cognistream-dashboard,Slack
+DEV001,2026-12-01T13:48:00,slack_message,5,data-pipeline,Slack
+DEV001,2026-12-01T14:03:00,coding,15,cognistream-api,Jira
+DEV001,2026-12-01T14:08:00,break,30,data-pipeline,Slack
+DEV001,2026-12-01T14:18:00,commit,5,data-pipeline,Slack
+DEV001,2026-12-01T14:29:00,coding,26,cognistream-api,VS Code
+DEV001,2026-12-01T14:44:00,commit,5,cognistream-dashboard,Slack
+DEV001,2026-12-01T14:56:00,coding,30,data-pipeline,VS Code
+DEV001,2026-12-01T15:03:00,meeting,28,cognistream-api,GitHub
+DEV001,2026-12-01T15:12:00,slack_message,19,cognistream-api,Slack
+DEV001,2026-12-01T15:30:00,break,19,data-pipeline,GitHub
+DEV001,2026-12-01T15:44:00,coding,23,data-pipeline,Slack
+DEV001,2026-12-01T16:03:00,ci_alert,16,cognistream-api,GitHub
+DEV001,2026-12-01T16:15:00,coding,2,data-pipeline,GitHub
+DEV001,2026-12-01T16:27:00,coding,24,data-pipeline,VS Code
+DEV001,2026-12-01T16:39:00,coding,3,cognistream-dashboard,VS Code
+DEV001,2026-12-01T16:51:00,coding,17,cognistream-api,GitHub
+DEV001,2026-12-01T17:11:00,coding,17,cognistream-dashboard,GitHub
+DEV001,2026-12-01T17:19:00,coding,15,cognistream-dashboard,Jira
+DEV001,2026-12-01T17:37:00,commit,25,cognistream-api,VS Code
+DEV001,2026-12-01T17:43:00,coding,12,cognistream-api,GitHub
+DEV001,2026-12-01T17:54:00,coding,16,cognistream-api,Jira
+DEV001,2026-12-01T18:04:00,coding,9,cognistream-api,Jira
+DEV001,2026-12-01T18:12:00,coding,19,cognistream-api,VS Code
+DEV001,2026-12-01T18:24:00,coding,17,cognistream-dashboard,GitHub
+DEV001,2026-12-01T18:41:00,ci_alert,7,cognistream-dashboard,VS Code
+DEV001,2026-12-01T18:58:00,coding,27,cognistream-dashboard,Slack
+DEV001,2026-12-01T19:16:00,slack_message,25,data-pipeline,Jira
+DEV001,2026-12-01T19:25:00,coding,8,cognistream-api,VS Code
+DEV001,2026-12-01T19:40:00,coding,20,cognistream-dashboard,GitHub
+DEV001,2026-12-01T19:46:00,break,4,cognistream-api,VS Code
+DEV001,2026-12-01T19:53:00,slack_message,9,cognistream-dashboard,VS Code
+DEV001,2026-12-01T20:05:00,slack_message,3,data-pipeline,VS Code
+DEV001,2026-12-01T20:23:00,slack_message,20,data-pipeline,Slack
+DEV001,2026-12-01T20:36:00,coding,24,cognistream-dashboard,GitHub
+DEV001,2026-12-01T20:49:00,coding,23,data-pipeline,Slack
+DEV001,2026-12-01T21:08:00,coding,26,cognistream-api,VS Code
+DEV001,2026-12-01T21:27:00,slack_message,20,cognistream-api,VS Code
+DEV001,2026-12-01T21:38:00,commit,6,cognistream-dashboard,VS Code
+DEV001,2026-12-01T21:50:00,coding,7,cognistream-dashboard,Slack
+DEV001,2026-12-01T21:55:00,slack_message,19,cognistream-dashboard,VS Code
+DEV001,2026-12-01T22:04:00,coding,30,cognistream-api,GitHub
+DEV001,2026-12-01T22:17:00,coding,8,data-pipeline,Slack
+DEV001,2026-12-01T22:28:00,slack_message,29,cognistream-dashboard,Jira
+DEV001,2026-12-01T22:41:00,ci_alert,29,cognistream-api,VS Code
+DEV001,2026-12-01T22:59:00,code_review,3,cognistream-api,Slack
+DEV001,2026-12-01T23:08:00,slack_message,10,cognistream-api,Jira
+DEV001,2026-12-01T23:26:00,slack_message,5,cognistream-api,GitHub
+DEV001,2026-12-01T23:32:00,code_review,20,data-pipeline,GitHub
+DEV001,2026-12-01T23:50:00,coding,11,cognistream-dashboard,VS Code
+DEV001,2026-12-02T00:06:00,coding,9,data-pipeline,VS Code
+DEV001,2026-12-02T00:22:00,code_review,30,cognistream-dashboard,GitHub
+DEV001,2026-12-02T00:34:00,ci_alert,27,cognistream-api,Jira
+DEV001,2026-12-02T00:39:00,coding,12,cognistream-dashboard,GitHub
+DEV001,2026-12-02T00:52:00,coding,24,cognistream-api,Jira
+DEV001,2026-12-02T00:58:00,code_review,9,cognistream-api,Jira
+DEV001,2026-12-02T01:14:00,coding,27,cognistream-api,GitHub
+DEV001,2026-12-02T01:19:00,slack_message,14,cognistream-dashboard,Slack
+DEV001,2026-12-02T01:26:00,break,10,cognistream-dashboard,Jira
+DEV001,2026-12-02T01:41:00,break,5,cognistream-dashboard,GitHub
+DEV001,2026-12-02T01:54:00,coding,21,cognistream-dashboard,Slack
+DEV001,2026-12-02T02:09:00,coding,18,cognistream-api,Jira
+DEV001,2026-12-02T02:20:00,coding,24,cognistream-dashboard,VS Code
+DEV001,2026-12-02T02:31:00,coding,4,data-pipeline,Slack
+DEV001,2026-12-02T02:46:00,slack_message,5,data-pipeline,Slack
+DEV001,2026-12-02T03:00:00,slack_message,12,cognistream-dashboard,Slack
+DEV001,2026-12-02T03:09:00,coding,23,cognistream-dashboard,GitHub
+DEV001,2026-12-02T03:23:00,coding,28,cognistream-api,Slack
+DEV001,2026-12-02T03:37:00,coding,27,data-pipeline,Slack
+DEV001,2026-12-02T03:56:00,coding,23,cognistream-api,Jira
+DEV001,2026-12-02T04:06:00,slack_message,11,data-pipeline,Slack
+DEV001,2026-12-02T04:13:00,code_review,26,cognistream-api,Slack
+DEV001,2026-12-02T04:25:00,code_review,6,cognistream-api,VS Code
+DEV001,2026-12-02T04:37:00,break,21,cognistream-api,Jira
+DEV001,2026-12-02T04:55:00,ci_alert,20,cognistream-api,Jira
+DEV001,2026-12-02T05:15:00,coding,6,data-pipeline,VS Code
+DEV001,2026-12-02T05:23:00,meeting,9,cognistream-api,Jira
+DEV001,2026-12-02T05:29:00,slack_message,29,cognistream-api,Jira
+DEV001,2026-12-02T05:38:00,code_review,23,data-pipeline,Slack
+DEV001,2026-12-02T05:57:00,slack_message,25,data-pipeline,Jira
+DEV001,2026-12-02T06:16:00,ci_alert,25,cognistream-dashboard,Jira
+DEV001,2026-12-02T06:29:00,meeting,28,data-pipeline,Slack
+DEV001,2026-12-02T06:49:00,slack_message,10,cognistream-dashboard,VS Code
+DEV001,2026-12-02T07:03:00,coding,12,cognistream-dashboard,VS Code
+DEV001,2026-12-02T07:12:00,coding,14,data-pipeline,GitHub
+DEV001,2026-12-02T07:23:00,coding,15,cognistream-dashboard,Jira
+DEV001,2026-12-02T07:41:00,coding,28,cognistream-dashboard,Jira
+DEV001,2026-12-02T07:46:00,code_review,26,data-pipeline,Jira
+DEV001,2026-12-02T08:06:00,coding,13,cognistream-dashboard,Jira
+DEV001,2026-12-02T08:24:00,commit,25,data-pipeline,GitHub
+DEV001,2026-12-02T08:44:00,coding,15,cognistream-dashboard,VS Code
+DEV001,2026-12-02T09:01:00,coding,23,cognistream-dashboard,GitHub
+DEV001,2026-12-02T09:20:00,ci_alert,21,data-pipeline,VS Code
+DEV001,2026-12-02T09:37:00,slack_message,23,cognistream-api,VS Code
+DEV001,2026-12-02T09:55:00,coding,16,cognistream-api,VS Code
+DEV001,2026-12-02T10:08:00,coding,8,cognistream-dashboard,Slack
+DEV001,2026-12-02T10:23:00,meeting,14,cognistream-dashboard,Jira
+DEV002,2026-12-01T09:00:00,code_review,17,cognistream-api,VS Code
+DEV002,2026-12-01T09:16:00,coding,4,data-pipeline,VS Code
+DEV002,2026-12-01T09:21:00,break,8,cognistream-api,GitHub
+DEV002,2026-12-01T09:33:00,coding,23,cognistream-api,GitHub
+DEV002,2026-12-01T09:52:00,slack_message,26,cognistream-dashboard,GitHub
+DEV002,2026-12-01T10:00:00,meeting,7,cognistream-dashboard,VS Code
+DEV002,2026-12-01T10:05:00,break,20,data-pipeline,Jira
+DEV002,2026-12-01T10:22:00,break,8,cognistream-api,GitHub
+DEV002,2026-12-01T10:30:00,slack_message,11,data-pipeline,VS Code
+DEV002,2026-12-01T10:36:00,coding,15,data-pipeline,Slack
+DEV002,2026-12-01T10:43:00,commit,12,cognistream-api,Jira
+DEV002,2026-12-01T11:03:00,coding,13,data-pipeline,Jira
+DEV002,2026-12-01T11:12:00,coding,25,data-pipeline,Slack
+DEV002,2026-12-01T11:32:00,commit,28,data-pipeline,Slack
+DEV002,2026-12-01T11:47:00,code_review,28,cognistream-api,Slack
+DEV002,2026-12-01T12:06:00,coding,16,data-pipeline,Jira
+DEV002,2026-12-01T12:21:00,coding,29,cognistream-dashboard,GitHub
+DEV002,2026-12-01T12:41:00,coding,27,cognistream-dashboard,Slack
+DEV002,2026-12-01T12:54:00,ci_alert,24,cognistream-dashboard,VS Code
+DEV002,2026-12-01T13:05:00,coding,25,cognistream-dashboard,Jira
+DEV002,2026-12-01T13:17:00,slack_message,22,data-pipeline,Jira
+DEV002,2026-12-01T13:36:00,code_review,4,cognistream-dashboard,GitHub
+DEV002,2026-12-01T13:53:00,slack_message,11,data-pipeline,Slack
+DEV002,2026-12-01T14:13:00,slack_message,13,cognistream-dashboard,Slack
+DEV002,2026-12-01T14:29:00,meeting,10,cognistream-dashboard,Slack
+DEV002,2026-12-01T14:41:00,coding,8,cognistream-dashboard,VS Code
+DEV002,2026-12-01T14:51:00,coding,25,cognistream-dashboard,Slack
+DEV002,2026-12-01T15:05:00,break,28,cognistream-api,Slack
+DEV002,2026-12-01T15:17:00,coding,11,cognistream-api,GitHub
+DEV002,2026-12-01T15:30:00,coding,3,data-pipeline,Slack
+DEV002,2026-12-01T15:39:00,slack_message,26,cognistream-dashboard,VS Code
+DEV002,2026-12-01T15:44:00,slack_message,17,cognistream-dashboard,Jira
+DEV002,2026-12-01T15:59:00,coding,3,cognistream-dashboard,Jira
+DEV002,2026-12-01T16:07:00,code_review,14,cognistream-dashboard,VS Code
+DEV002,2026-12-01T16:13:00,coding,27,data-pipeline,Slack
+DEV002,2026-12-01T16:20:00,break,5,data-pipeline,Jira
+DEV002,2026-12-01T16:32:00,meeting,14,cognistream-dashboard,Jira
+DEV002,2026-12-01T16:46:00,ci_alert,15,cognistream-dashboard,VS Code
+DEV002,2026-12-01T16:54:00,break,8,data-pipeline,GitHub
+DEV002,2026-12-01T17:07:00,slack_message,7,cognistream-api,GitHub
+DEV002,2026-12-01T17:14:00,coding,15,cognistream-dashboard,Jira
+DEV002,2026-12-01T17:28:00,coding,11,data-pipeline,Slack
+DEV002,2026-12-01T17:47:00,coding,9,cognistream-dashboard,GitHub
+DEV002,2026-12-01T18:05:00,coding,9,data-pipeline,GitHub
+DEV002,2026-12-01T18:18:00,code_review,4,cognistream-api,GitHub
+DEV002,2026-12-01T18:32:00,slack_message,28,data-pipeline,Slack
+DEV002,2026-12-01T18:51:00,coding,24,cognistream-dashboard,Jira
+DEV002,2026-12-01T19:04:00,commit,17,cognistream-dashboard,VS Code
+DEV002,2026-12-01T19:10:00,ci_alert,25,cognistream-dashboard,Slack
+DEV002,2026-12-01T19:15:00,coding,23,data-pipeline,VS Code
+DEV002,2026-12-01T19:28:00,slack_message,26,cognistream-api,Jira
+DEV002,2026-12-01T19:47:00,ci_alert,7,data-pipeline,Jira
+DEV002,2026-12-01T20:07:00,break,17,cognistream-dashboard,Jira
+DEV002,2026-12-01T20:22:00,coding,5,cognistream-api,Slack
+DEV002,2026-12-01T20:40:00,slack_message,11,data-pipeline,Jira
+DEV002,2026-12-01T20:46:00,commit,12,cognistream-dashboard,Slack
+DEV002,2026-12-01T20:54:00,break,14,data-pipeline,VS Code
+DEV002,2026-12-01T21:13:00,coding,8,data-pipeline,Slack
+DEV002,2026-12-01T21:33:00,slack_message,26,cognistream-api,GitHub
+DEV002,2026-12-01T21:46:00,commit,11,cognistream-dashboard,Jira
+DEV002,2026-12-01T21:54:00,coding,22,data-pipeline,GitHub
+DEV002,2026-12-01T22:04:00,coding,2,data-pipeline,Jira
+DEV002,2026-12-01T22:11:00,coding,28,cognistream-api,Jira
+DEV002,2026-12-01T22:19:00,slack_message,6,cognistream-dashboard,Slack
+DEV002,2026-12-01T22:32:00,coding,17,cognistream-dashboard,GitHub
+DEV002,2026-12-01T22:51:00,slack_message,14,cognistream-api,GitHub
+DEV002,2026-12-01T22:58:00,coding,27,cognistream-dashboard,Slack
+DEV002,2026-12-01T23:11:00,code_review,11,data-pipeline,Slack
+DEV002,2026-12-01T23:31:00,ci_alert,16,data-pipeline,Jira
+DEV002,2026-12-01T23:47:00,coding,26,data-pipeline,Jira
+DEV002,2026-12-02T00:06:00,break,29,cognistream-api,GitHub
+DEV002,2026-12-02T00:23:00,coding,26,cognistream-dashboard,VS Code
+DEV002,2026-12-02T00:38:00,meeting,24,cognistream-dashboard,Jira
+DEV002,2026-12-02T00:47:00,commit,3,cognistream-api,Slack
+DEV002,2026-12-02T00:55:00,ci_alert,16,cognistream-api,Jira
+DEV002,2026-12-02T01:00:00,meeting,15,data-pipeline,GitHub
+DEV002,2026-12-02T01:07:00,commit,10,cognistream-dashboard,Jira
+DEV002,2026-12-02T01:14:00,code_review,29,data-pipeline,Jira
+DEV002,2026-12-02T01:29:00,slack_message,30,cognistream-dashboard,VS Code
+DEV002,2026-12-02T01:36:00,coding,23,cognistream-dashboard,GitHub
+DEV002,2026-12-02T01:43:00,coding,5,data-pipeline,VS Code
+DEV002,2026-12-02T02:02:00,coding,11,cognistream-api,VS Code
+DEV002,2026-12-02T02:17:00,code_review,11,cognistream-dashboard,Slack
+DEV002,2026-12-02T02:35:00,coding,18,cognistream-dashboard,GitHub
+DEV002,2026-12-02T02:45:00,coding,21,cognistream-dashboard,GitHub
+DEV002,2026-12-02T03:05:00,ci_alert,6,cognistream-api,Jira
+DEV002,2026-12-02T03:18:00,commit,23,cognistream-api,Jira
+DEV002,2026-12-02T03:32:00,slack_message,7,cognistream-api,Jira
+DEV002,2026-12-02T03:48:00,break,11,data-pipeline,Jira
+DEV002,2026-12-02T04:01:00,commit,11,cognistream-api,Jira
+DEV002,2026-12-02T04:21:00,coding,14,data-pipeline,Slack
+DEV002,2026-12-02T04:35:00,break,11,cognistream-api,Jira
+DEV002,2026-12-02T04:48:00,coding,29,data-pipeline,VS Code
+DEV002,2026-12-02T05:08:00,code_review,30,cognistream-dashboard,GitHub
+DEV002,2026-12-02T05:24:00,coding,8,data-pipeline,Slack
+DEV002,2026-12-02T05:33:00,slack_message,30,data-pipeline,VS Code
+DEV002,2026-12-02T05:47:00,code_review,3,data-pipeline,Slack
+DEV002,2026-12-02T05:56:00,coding,11,cognistream-dashboard,Jira
+DEV002,2026-12-02T06:06:00,coding,27,data-pipeline,Slack
+DEV002,2026-12-02T06:19:00,code_review,10,cognistream-dashboard,Slack
+DEV002,2026-12-02T06:34:00,code_review,16,cognistream-api,GitHub
+DEV002,2026-12-02T06:46:00,ci_alert,25,data-pipeline,Jira
+DEV002,2026-12-02T07:02:00,coding,14,cognistream-api,Slack
+DEV002,2026-12-02T07:10:00,commit,23,data-pipeline,Slack
+DEV002,2026-12-02T07:27:00,code_review,13,cognistream-api,GitHub
+DEV002,2026-12-02T07:47:00,coding,30,data-pipeline,Slack
+DEV002,2026-12-02T07:59:00,slack_message,22,cognistream-dashboard,Slack
+DEV002,2026-12-02T08:17:00,coding,3,cognistream-api,Slack
+DEV002,2026-12-02T08:37:00,coding,9,data-pipeline,GitHub
+DEV002,2026-12-02T08:54:00,commit,23,data-pipeline,Jira
+DEV002,2026-12-02T09:03:00,ci_alert,22,cognistream-api,Jira
+DEV002,2026-12-02T09:21:00,break,10,cognistream-api,Slack
+DEV002,2026-12-02T09:32:00,coding,9,cognistream-dashboard,VS Code
+DEV002,2026-12-02T09:48:00,commit,22,cognistream-dashboard,VS Code
+DEV002,2026-12-02T10:05:00,coding,5,cognistream-dashboard,VS Code
+DEV002,2026-12-02T10:16:00,slack_message,21,cognistream-api,VS Code
+DEV002,2026-12-02T10:31:00,coding,6,data-pipeline,GitHub
+DEV002,2026-12-02T10:38:00,code_review,19,cognistream-api,GitHub
+DEV002,2026-12-02T10:50:00,coding,6,data-pipeline,VS Code
+DEV002,2026-12-02T11:03:00,code_review,6,cognistream-api,Slack
+DEV003,2026-12-01T09:00:00,coding,29,cognistream-api,GitHub
+DEV003,2026-12-01T09:05:00,coding,27,cognistream-api,Slack
+DEV003,2026-12-01T09:10:00,coding,3,cognistream-api,Jira
+DEV003,2026-12-01T09:18:00,meeting,17,cognistream-dashboard,Slack
+DEV003,2026-12-01T09:26:00,commit,9,data-pipeline,VS Code
+DEV003,2026-12-01T09:40:00,commit,2,cognistream-api,Jira
+DEV003,2026-12-01T09:57:00,coding,5,cognistream-dashboard,Jira
+DEV003,2026-12-01T10:04:00,ci_alert,12,data-pipeline,GitHub
+DEV003,2026-12-01T10:11:00,coding,21,data-pipeline,Slack
+DEV003,2026-12-01T10:28:00,break,18,cognistream-dashboard,Jira
+DEV003,2026-12-01T10:46:00,coding,24,cognistream-api,GitHub
+DEV003,2026-12-01T11:04:00,commit,9,cognistream-dashboard,Slack
+DEV003,2026-12-01T11:23:00,coding,25,cognistream-api,Slack
+DEV003,2026-12-01T11:41:00,coding,10,cognistream-dashboard,GitHub
+DEV003,2026-12-01T12:01:00,coding,28,cognistream-api,VS Code
+DEV003,2026-12-01T12:19:00,coding,25,cognistream-dashboard,GitHub
+DEV003,2026-12-01T12:25:00,slack_message,19,data-pipeline,Slack
+DEV003,2026-12-01T12:33:00,coding,29,data-pipeline,Jira
+DEV003,2026-12-01T12:39:00,break,21,cognistream-dashboard,Slack
+DEV003,2026-12-01T12:47:00,slack_message,8,cognistream-api,Jira
+DEV003,2026-12-01T12:59:00,code_review,13,data-pipeline,Slack
+DEV003,2026-12-01T13:07:00,meeting,20,cognistream-api,Jira
+DEV003,2026-12-01T13:12:00,slack_message,23,data-pipeline,Slack
+DEV003,2026-12-01T13:17:00,coding,24,cognistream-dashboard,Slack
+DEV003,2026-12-01T13:33:00,coding,29,cognistream-api,Jira
+DEV003,2026-12-01T13:40:00,coding,22,cognistream-api,VS Code
+DEV003,2026-12-01T13:51:00,coding,16,cognistream-dashboard,GitHub
+DEV003,2026-12-01T14:07:00,coding,12,data-pipeline,VS Code
+DEV003,2026-12-01T14:13:00,coding,26,data-pipeline,VS Code
+DEV003,2026-12-01T14:20:00,coding,23,cognistream-dashboard,Jira
+DEV003,2026-12-01T14:39:00,coding,8,data-pipeline,VS Code
+DEV003,2026-12-01T14:55:00,coding,11,data-pipeline,Jira
+DEV003,2026-12-01T15:09:00,coding,14,data-pipeline,VS Code
+DEV003,2026-12-01T15:14:00,coding,8,cognistream-api,Slack
+DEV003,2026-12-01T15:28:00,coding,2,cognistream-dashboard,Jira
+DEV003,2026-12-01T15:38:00,coding,19,data-pipeline,GitHub
+DEV003,2026-12-01T15:54:00,coding,29,data-pipeline,VS Code
+DEV003,2026-12-01T16:12:00,coding,4,cognistream-dashboard,Jira
+DEV003,2026-12-01T16:29:00,meeting,15,cognistream-dashboard,VS Code
+DEV003,2026-12-01T16:46:00,coding,12,cognistream-api,Jira
+DEV003,2026-12-01T17:02:00,coding,29,cognistream-api,GitHub
+DEV003,2026-12-01T17:20:00,slack_message,18,cognistream-api,Jira
+DEV003,2026-12-01T17:34:00,meeting,9,cognistream-dashboard,GitHub
+DEV003,2026-12-01T17:41:00,commit,5,data-pipeline,GitHub
+DEV003,2026-12-01T17:57:00,coding,28,data-pipeline,GitHub
+DEV003,2026-12-01T18:09:00,coding,10,cognistream-api,GitHub
+DEV003,2026-12-01T18:18:00,meeting,22,cognistream-api,GitHub
+DEV003,2026-12-01T18:38:00,commit,20,data-pipeline,Jira
+DEV003,2026-12-01T18:53:00,ci_alert,22,cognistream-dashboard,GitHub
+DEV003,2026-12-01T19:12:00,coding,16,data-pipeline,Slack
+DEV003,2026-12-01T19:25:00,slack_message,13,data-pipeline,VS Code
+DEV003,2026-12-01T19:39:00,commit,3,cognistream-api,Slack
+DEV003,2026-12-01T19:53:00,coding,29,cognistream-api,Jira
+DEV003,2026-12-01T20:12:00,slack_message,27,data-pipeline,VS Code
+DEV003,2026-12-01T20:31:00,ci_alert,20,data-pipeline,GitHub
+DEV003,2026-12-01T20:46:00,slack_message,18,cognistream-api,VS Code
+DEV003,2026-12-01T21:05:00,coding,30,cognistream-dashboard,VS Code
+DEV003,2026-12-01T21:15:00,coding,24,cognistream-dashboard,Jira
+DEV003,2026-12-01T21:25:00,coding,11,cognistream-dashboard,Jira
+DEV003,2026-12-01T21:40:00,slack_message,3,data-pipeline,Slack
+DEV003,2026-12-01T21:47:00,coding,19,data-pipeline,Jira
+DEV003,2026-12-01T22:01:00,coding,29,data-pipeline,GitHub
+DEV003,2026-12-01T22:16:00,coding,23,cognistream-api,Slack
+DEV003,2026-12-01T22:30:00,break,24,data-pipeline,Jira
+DEV003,2026-12-01T22:39:00,slack_message,4,cognistream-dashboard,Jira
+DEV003,2026-12-01T22:54:00,code_review,23,data-pipeline,VS Code
+DEV003,2026-12-01T23:12:00,commit,2,cognistream-dashboard,Slack
+DEV003,2026-12-01T23:22:00,break,12,cognistream-dashboard,GitHub
+DEV003,2026-12-01T23:34:00,break,6,cognistream-api,Slack
+DEV003,2026-12-01T23:42:00,commit,19,data-pipeline,VS Code
+DEV003,2026-12-01T23:57:00,ci_alert,21,cognistream-api,Jira
+DEV003,2026-12-02T00:06:00,coding,28,data-pipeline,GitHub
+DEV003,2026-12-02T00:25:00,coding,13,data-pipeline,GitHub
+DEV003,2026-12-02T00:44:00,slack_message,26,data-pipeline,Jira
+DEV003,2026-12-02T00:56:00,commit,11,cognistream-dashboard,GitHub
+DEV003,2026-12-02T01:12:00,slack_message,20,cognistream-dashboard,Jira
+DEV003,2026-12-02T01:26:00,meeting,18,data-pipeline,Jira
+DEV003,2026-12-02T01:36:00,code_review,27,data-pipeline,GitHub
+DEV003,2026-12-02T01:49:00,coding,17,cognistream-dashboard,VS Code
+DEV003,2026-12-02T01:57:00,coding,26,cognistream-api,Slack
+DEV003,2026-12-02T02:16:00,ci_alert,6,cognistream-dashboard,VS Code
+DEV003,2026-12-02T02:28:00,code_review,30,cognistream-dashboard,VS Code
+DEV003,2026-12-02T02:46:00,coding,18,cognistream-dashboard,GitHub
+DEV003,2026-12-02T03:03:00,break,13,cognistream-api,VS Code
+DEV003,2026-12-02T03:18:00,break,28,data-pipeline,Slack
+DEV003,2026-12-02T03:27:00,coding,11,cognistream-dashboard,GitHub
+DEV003,2026-12-02T03:47:00,coding,2,cognistream-api,VS Code
+DEV003,2026-12-02T04:00:00,coding,6,data-pipeline,Jira
+DEV003,2026-12-02T04:08:00,meeting,9,cognistream-dashboard,VS Code
+DEV003,2026-12-02T04:14:00,coding,22,data-pipeline,Jira
+DEV003,2026-12-02T04:21:00,coding,30,cognistream-dashboard,VS Code
+DEV003,2026-12-02T04:33:00,meeting,11,cognistream-dashboard,VS Code
+DEV003,2026-12-02T04:49:00,coding,15,cognistream-api,VS Code
+DEV003,2026-12-02T05:05:00,coding,18,data-pipeline,VS Code
+DEV003,2026-12-02T05:22:00,ci_alert,3,data-pipeline,Jira
+DEV003,2026-12-02T05:38:00,coding,2,cognistream-dashboard,VS Code
+DEV003,2026-12-02T05:54:00,coding,23,data-pipeline,VS Code
+DEV003,2026-12-02T06:09:00,coding,13,data-pipeline,Slack
+DEV003,2026-12-02T06:19:00,code_review,23,cognistream-dashboard,Jira
+DEV003,2026-12-02T06:29:00,code_review,4,data-pipeline,Jira
+DEV003,2026-12-02T06:35:00,coding,3,cognistream-api,VS Code
+DEV003,2026-12-02T06:50:00,break,18,cognistream-dashboard,Jira
+DEV003,2026-12-02T07:03:00,coding,22,cognistream-api,Slack
+DEV003,2026-12-02T07:19:00,ci_alert,3,data-pipeline,Slack
+DEV003,2026-12-02T07:32:00,coding,13,cognistream-dashboard,Jira
+DEV003,2026-12-02T07:51:00,ci_alert,14,cognistream-dashboard,GitHub
+DEV003,2026-12-02T08:11:00,slack_message,13,data-pipeline,Slack
+DEV003,2026-12-02T08:18:00,meeting,4,cognistream-dashboard,GitHub
+DEV003,2026-12-02T08:32:00,coding,4,cognistream-dashboard,Slack
+DEV003,2026-12-02T08:46:00,coding,24,cognistream-dashboard,GitHub
+DEV003,2026-12-02T09:05:00,coding,3,data-pipeline,Slack
+DEV003,2026-12-02T09:23:00,coding,27,cognistream-api,VS Code
+DEV003,2026-12-02T09:40:00,coding,27,data-pipeline,GitHub
+DEV003,2026-12-02T09:45:00,coding,21,data-pipeline,Jira
+DEV003,2026-12-02T09:51:00,coding,9,data-pipeline,Slack
+DEV003,2026-12-02T10:07:00,coding,20,cognistream-api,GitHub
+DEV003,2026-12-02T10:26:00,break,13,cognistream-dashboard,VS Code
+DEV003,2026-12-02T10:35:00,commit,14,cognistream-dashboard,Slack
+DEV003,2026-12-02T10:47:00,break,2,data-pipeline,GitHub
+DEV003,2026-12-02T11:07:00,commit,19,cognistream-api,Slack
+DEV004,2026-12-01T09:00:00,meeting,8,data-pipeline,Slack
+DEV004,2026-12-01T09:20:00,coding,6,cognistream-api,Jira
+DEV004,2026-12-01T09:30:00,ci_alert,16,cognistream-api,Slack
+DEV004,2026-12-01T09:46:00,meeting,19,data-pipeline,Slack
+DEV004,2026-12-01T10:00:00,code_review,24,data-pipeline,GitHub
+DEV004,2026-12-01T10:16:00,commit,5,cognistream-api,GitHub
+DEV004,2026-12-01T10:28:00,code_review,2,cognistream-dashboard,Slack
+DEV004,2026-12-01T10:47:00,code_review,19,cognistream-api,VS Code
+DEV004,2026-12-01T10:54:00,coding,24,data-pipeline,Jira
+DEV004,2026-12-01T11:12:00,meeting,28,data-pipeline,VS Code
+DEV004,2026-12-01T11:21:00,break,22,cognistream-api,Jira
+DEV004,2026-12-01T11:40:00,slack_message,13,cognistream-api,GitHub
+DEV004,2026-12-01T11:49:00,coding,29,cognistream-api,VS Code
+DEV004,2026-12-01T11:58:00,coding,7,cognistream-dashboard,GitHub
+DEV004,2026-12-01T12:14:00,break,18,cognistream-dashboard,VS Code
+DEV004,2026-12-01T12:27:00,coding,19,cognistream-dashboard,GitHub
+DEV004,2026-12-01T12:41:00,slack_message,4,data-pipeline,GitHub
+DEV004,2026-12-01T12:50:00,coding,21,data-pipeline,Slack
+DEV004,2026-12-01T12:56:00,code_review,2,cognistream-api,VS Code
+DEV004,2026-12-01T13:09:00,slack_message,26,data-pipeline,Jira
+DEV004,2026-12-01T13:14:00,commit,22,data-pipeline,Slack
+DEV004,2026-12-01T13:28:00,commit,27,data-pipeline,Jira
+DEV004,2026-12-01T13:42:00,commit,24,cognistream-api,GitHub
+DEV004,2026-12-01T14:01:00,coding,16,cognistream-api,Slack
+DEV004,2026-12-01T14:10:00,coding,24,cognistream-dashboard,Slack
+DEV004,2026-12-01T14:27:00,coding,13,data-pipeline,VS Code
+DEV004,2026-12-01T14:42:00,coding,5,cognistream-dashboard,Jira
+DEV004,2026-12-01T14:54:00,coding,3,cognistream-dashboard,Jira
+DEV004,2026-12-01T15:12:00,coding,29,cognistream-api,Slack
+DEV004,2026-12-01T15:27:00,coding,7,cognistream-dashboard,Jira
+DEV004,2026-12-01T15:47:00,ci_alert,17,cognistream-api,VS Code
+DEV004,2026-12-01T16:04:00,commit,9,cognistream-api,Slack
+DEV004,2026-12-01T16:10:00,coding,17,data-pipeline,Jira
+DEV004,2026-12-01T16:24:00,commit,29,cognistream-api,Jira
+DEV004,2026-12-01T16:33:00,ci_alert,25,cognistream-dashboard,Jira
+DEV004,2026-12-01T16:49:00,coding,3,data-pipeline,GitHub
+DEV004,2026-12-01T17:05:00,slack_message,4,cognistream-dashboard,Jira
+DEV004,2026-12-01T17:18:00,code_review,21,data-pipeline,VS Code
+DEV004,2026-12-01T17:27:00,break,14,cognistream-dashboard,Slack
+DEV004,2026-12-01T17:43:00,meeting,8,data-pipeline,Jira
+DEV004,2026-12-01T17:49:00,coding,6,data-pipeline,Slack
+DEV004,2026-12-01T18:09:00,commit,6,data-pipeline,GitHub
+DEV004,2026-12-01T18:24:00,break,12,cognistream-api,Jira
+DEV004,2026-12-01T18:38:00,slack_message,18,data-pipeline,Jira
+DEV004,2026-12-01T18:52:00,commit,2,cognistream-dashboard,Slack
+DEV004,2026-12-01T19:00:00,break,20,cognistream-dashboard,VS Code
+DEV004,2026-12-01T19:20:00,coding,22,data-pipeline,GitHub
+DEV004,2026-12-01T19:26:00,slack_message,7,data-pipeline,Jira
+DEV004,2026-12-01T19:35:00,code_review,9,cognistream-api,VS Code
+DEV004,2026-12-01T19:46:00,coding,12,cognistream-dashboard,GitHub
+DEV004,2026-12-01T20:04:00,slack_message,15,data-pipeline,Jira
+DEV004,2026-12-01T20:10:00,meeting,18,cognistream-api,Slack
+DEV004,2026-12-01T20:30:00,commit,12,cognistream-api,Jira
+DEV004,2026-12-01T20:45:00,commit,23,data-pipeline,Slack
+DEV004,2026-12-01T21:05:00,coding,9,cognistream-dashboard,Slack
+DEV004,2026-12-01T21:17:00,break,11,cognistream-dashboard,GitHub
+DEV004,2026-12-01T21:37:00,coding,13,data-pipeline,Slack
+DEV004,2026-12-01T21:51:00,coding,23,data-pipeline,Jira
+DEV004,2026-12-01T22:08:00,code_review,26,cognistream-api,Slack
+DEV004,2026-12-01T22:14:00,coding,24,cognistream-api,Slack
+DEV004,2026-12-01T22:33:00,slack_message,25,cognistream-dashboard,GitHub
+DEV004,2026-12-01T22:44:00,code_review,10,data-pipeline,Slack
+DEV004,2026-12-01T22:53:00,coding,25,data-pipeline,GitHub
+DEV004,2026-12-01T23:05:00,coding,30,data-pipeline,GitHub
+DEV004,2026-12-01T23:17:00,coding,15,cognistream-dashboard,Jira
+DEV004,2026-12-01T23:25:00,slack_message,6,cognistream-api,GitHub
+DEV004,2026-12-01T23:43:00,slack_message,30,cognistream-dashboard,Jira
+DEV004,2026-12-01T23:54:00,meeting,11,cognistream-dashboard,Slack
+DEV004,2026-12-02T00:00:00,ci_alert,4,data-pipeline,GitHub
+DEV004,2026-12-02T00:06:00,ci_alert,7,cognistream-dashboard,GitHub
+DEV004,2026-12-02T00:12:00,break,14,cognistream-dashboard,GitHub
+DEV004,2026-12-02T00:26:00,ci_alert,2,cognistream-dashboard,VS Code
+DEV004,2026-12-02T00:41:00,coding,22,data-pipeline,Jira
+DEV004,2026-12-02T00:50:00,code_review,16,cognistream-dashboard,GitHub
+DEV004,2026-12-02T00:58:00,coding,25,cognistream-dashboard,Slack
+DEV004,2026-12-02T01:08:00,coding,12,cognistream-dashboard,GitHub
+DEV004,2026-12-02T01:18:00,slack_message,22,cognistream-dashboard,Jira
+DEV004,2026-12-02T01:33:00,coding,23,cognistream-api,GitHub
+DEV004,2026-12-02T01:42:00,commit,9,cognistream-api,Slack
+DEV004,2026-12-02T01:59:00,coding,26,cognistream-dashboard,Slack
+DEV004,2026-12-02T02:13:00,slack_message,20,cognistream-api,Slack
+DEV004,2026-12-02T02:29:00,slack_message,3,data-pipeline,VS Code
+DEV004,2026-12-02T02:48:00,coding,14,data-pipeline,Slack
+DEV004,2026-12-02T02:56:00,slack_message,11,cognistream-dashboard,GitHub
+DEV004,2026-12-02T03:08:00,break,17,cognistream-api,Jira
+DEV004,2026-12-02T03:24:00,coding,19,cognistream-dashboard,GitHub
+DEV004,2026-12-02T03:36:00,slack_message,21,cognistream-api,Jira
+DEV004,2026-12-02T03:52:00,coding,20,cognistream-api,VS Code
+DEV004,2026-12-02T04:03:00,slack_message,6,cognistream-api,Slack
+DEV004,2026-12-02T04:22:00,coding,8,data-pipeline,Jira
+DEV004,2026-12-02T04:29:00,ci_alert,16,cognistream-api,Jira
+DEV004,2026-12-02T04:38:00,commit,16,data-pipeline,VS Code
+DEV004,2026-12-02T04:57:00,slack_message,11,data-pipeline,VS Code
+DEV004,2026-12-02T05:14:00,coding,2,data-pipeline,GitHub
+DEV004,2026-12-02T05:21:00,coding,13,data-pipeline,VS Code
+DEV004,2026-12-02T05:27:00,break,4,cognistream-dashboard,VS Code
+DEV004,2026-12-02T05:41:00,coding,26,cognistream-api,Jira
+DEV004,2026-12-02T05:57:00,break,14,cognistream-dashboard,Jira
+DEV004,2026-12-02T06:14:00,coding,23,data-pipeline,GitHub
+DEV004,2026-12-02T06:30:00,coding,19,cognistream-dashboard,GitHub
+DEV004,2026-12-02T06:42:00,code_review,26,cognistream-api,Slack
+DEV004,2026-12-02T07:01:00,slack_message,19,cognistream-dashboard,Jira
+DEV004,2026-12-02T07:13:00,coding,13,cognistream-api,Slack
+DEV004,2026-12-02T07:24:00,break,25,cognistream-api,VS Code
+DEV004,2026-12-02T07:42:00,slack_message,30,cognistream-api,GitHub
+DEV004,2026-12-02T07:53:00,coding,21,cognistream-api,Jira
+DEV004,2026-12-02T07:59:00,coding,3,cognistream-dashboard,Jira
+DEV004,2026-12-02T08:11:00,commit,26,cognistream-api,GitHub
+DEV004,2026-12-02T08:25:00,coding,25,data-pipeline,Slack
+DEV004,2026-12-02T08:40:00,coding,30,cognistream-api,GitHub
+DEV004,2026-12-02T08:58:00,coding,3,data-pipeline,GitHub
+DEV004,2026-12-02T09:16:00,slack_message,3,cognistream-dashboard,Jira
+DEV004,2026-12-02T09:31:00,slack_message,15,cognistream-api,Slack
+DEV004,2026-12-02T09:48:00,coding,19,cognistream-dashboard,GitHub
+DEV004,2026-12-02T10:00:00,coding,24,cognistream-api,Jira
+DEV004,2026-12-02T10:06:00,slack_message,15,data-pipeline,GitHub
+DEV004,2026-12-02T10:23:00,coding,8,cognistream-dashboard,VS Code
+DEV004,2026-12-02T10:42:00,code_review,4,data-pipeline,GitHub
+DEV004,2026-12-02T10:48:00,coding,23,data-pipeline,VS Code
+DEV004,2026-12-02T10:55:00,coding,26,data-pipeline,GitHub
+DEV005,2026-12-01T09:00:00,coding,12,cognistream-dashboard,VS Code
+DEV005,2026-12-01T09:11:00,break,25,cognistream-api,Jira
+DEV005,2026-12-01T09:23:00,slack_message,24,cognistream-api,Jira
+DEV005,2026-12-01T09:35:00,slack_message,26,cognistream-dashboard,Jira
+DEV005,2026-12-01T09:54:00,commit,13,cognistream-dashboard,Slack
+DEV005,2026-12-01T10:10:00,commit,17,cognistream-dashboard,VS Code
+DEV005,2026-12-01T10:30:00,meeting,12,cognistream-api,Slack
+DEV005,2026-12-01T10:45:00,coding,20,cognistream-api,GitHub
+DEV005,2026-12-01T10:50:00,coding,20,data-pipeline,Jira
+DEV005,2026-12-01T11:04:00,coding,12,cognistream-api,Jira
+DEV005,2026-12-01T11:16:00,commit,22,data-pipeline,Slack
+DEV005,2026-12-01T11:29:00,meeting,17,data-pipeline,Jira
+DEV005,2026-12-01T11:48:00,coding,27,cognistream-dashboard,GitHub
+DEV005,2026-12-01T11:57:00,meeting,17,cognistream-api,VS Code
+DEV005,2026-12-01T12:03:00,code_review,4,data-pipeline,VS Code
+DEV005,2026-12-01T12:08:00,coding,28,data-pipeline,GitHub
+DEV005,2026-12-01T12:15:00,meeting,2,cognistream-api,Jira
+DEV005,2026-12-01T12:31:00,coding,22,data-pipeline,Jira
+DEV005,2026-12-01T12:51:00,coding,19,data-pipeline,Jira
+DEV005,2026-12-01T12:56:00,coding,25,cognistream-dashboard,Slack
+DEV005,2026-12-01T13:01:00,commit,24,data-pipeline,Jira
+DEV005,2026-12-01T13:11:00,coding,5,data-pipeline,GitHub
+DEV005,2026-12-01T13:23:00,coding,18,cognistream-dashboard,Slack
+DEV005,2026-12-01T13:36:00,code_review,4,cognistream-dashboard,Jira
+DEV005,2026-12-01T13:55:00,slack_message,24,cognistream-api,Slack
+DEV005,2026-12-01T14:02:00,slack_message,29,data-pipeline,VS Code
+DEV005,2026-12-01T14:09:00,coding,14,data-pipeline,Jira
+DEV005,2026-12-01T14:15:00,slack_message,24,cognistream-api,VS Code
+DEV005,2026-12-01T14:35:00,code_review,22,cognistream-dashboard,VS Code
+DEV005,2026-12-01T14:41:00,coding,30,data-pipeline,Jira
+DEV005,2026-12-01T14:54:00,coding,4,data-pipeline,Slack
+DEV005,2026-12-01T15:00:00,coding,29,cognistream-dashboard,VS Code
+DEV005,2026-12-01T15:11:00,slack_message,26,data-pipeline,Jira
+DEV005,2026-12-01T15:18:00,coding,20,cognistream-api,Jira
+DEV005,2026-12-01T15:33:00,coding,25,cognistream-api,VS Code
+DEV005,2026-12-01T15:49:00,coding,15,cognistream-api,VS Code
+DEV005,2026-12-01T16:04:00,slack_message,21,data-pipeline,Jira
+DEV005,2026-12-01T16:19:00,coding,10,cognistream-dashboard,Jira
+DEV005,2026-12-01T16:31:00,coding,14,cognistream-dashboard,GitHub
+DEV005,2026-12-01T16:48:00,coding,21,cognistream-dashboard,GitHub
+DEV005,2026-12-01T16:55:00,coding,6,cognistream-dashboard,GitHub
+DEV005,2026-12-01T17:12:00,coding,5,cognistream-api,VS Code
+DEV005,2026-12-01T17:26:00,coding,26,cognistream-dashboard,VS Code
+DEV005,2026-12-01T17:35:00,coding,15,cognistream-dashboard,Jira
+DEV005,2026-12-01T17:43:00,coding,13,data-pipeline,VS Code
+DEV005,2026-12-01T17:58:00,ci_alert,2,cognistream-dashboard,Jira
+DEV005,2026-12-01T18:15:00,meeting,25,data-pipeline,GitHub
+DEV005,2026-12-01T18:25:00,slack_message,7,cognistream-api,Slack
+DEV005,2026-12-01T18:39:00,coding,6,cognistream-api,GitHub
+DEV005,2026-12-01T18:57:00,coding,11,cognistream-dashboard,VS Code
+DEV005,2026-12-01T19:13:00,coding,9,data-pipeline,Jira
+DEV005,2026-12-01T19:24:00,commit,6,cognistream-dashboard,VS Code
+DEV005,2026-12-01T19:41:00,coding,21,cognistream-dashboard,Slack
+DEV005,2026-12-01T20:00:00,coding,28,data-pipeline,GitHub
+DEV005,2026-12-01T20:14:00,coding,24,cognistream-api,Jira
+DEV005,2026-12-01T20:29:00,coding,14,cognistream-dashboard,Slack
+DEV005,2026-12-01T20:49:00,break,27,cognistream-api,Slack
+DEV005,2026-12-01T21:06:00,coding,27,cognistream-dashboard,Slack
+DEV005,2026-12-01T21:14:00,break,8,data-pipeline,GitHub
+DEV005,2026-12-01T21:19:00,break,16,data-pipeline,GitHub
+DEV005,2026-12-01T21:38:00,code_review,28,data-pipeline,VS Code
+DEV005,2026-12-01T21:56:00,slack_message,6,data-pipeline,Slack
+DEV005,2026-12-01T22:08:00,coding,6,data-pipeline,Jira
+DEV005,2026-12-01T22:25:00,coding,21,cognistream-dashboard,Jira
+DEV005,2026-12-01T22:43:00,commit,27,cognistream-dashboard,VS Code
+DEV005,2026-12-01T22:51:00,meeting,23,data-pipeline,Slack
+DEV005,2026-12-01T23:01:00,slack_message,3,data-pipeline,Jira
+DEV005,2026-12-01T23:16:00,break,15,cognistream-api,VS Code
+DEV005,2026-12-01T23:24:00,coding,18,data-pipeline,GitHub
+DEV005,2026-12-01T23:43:00,coding,16,data-pipeline,GitHub
+DEV005,2026-12-01T23:59:00,break,17,cognistream-api,Slack
+DEV005,2026-12-02T00:17:00,break,4,cognistream-api,GitHub
+DEV005,2026-12-02T00:33:00,coding,16,cognistream-api,Jira
+DEV005,2026-12-02T00:49:00,commit,16,data-pipeline,Jira
+DEV005,2026-12-02T01:04:00,coding,3,data-pipeline,VS Code
+DEV005,2026-12-02T01:09:00,code_review,22,cognistream-api,GitHub
+DEV005,2026-12-02T01:21:00,commit,19,cognistream-api,Slack
+DEV005,2026-12-02T01:39:00,break,9,cognistream-dashboard,GitHub
+DEV005,2026-12-02T01:49:00,slack_message,15,cognistream-dashboard,VS Code
+DEV005,2026-12-02T02:00:00,coding,15,cognistream-dashboard,VS Code
+DEV005,2026-12-02T02:11:00,coding,26,data-pipeline,VS Code
+DEV005,2026-12-02T02:19:00,code_review,19,cognistream-api,Slack
+DEV005,2026-12-02T02:34:00,coding,5,cognistream-dashboard,Jira
+DEV005,2026-12-02T02:49:00,slack_message,21,cognistream-dashboard,VS Code
+DEV005,2026-12-02T03:05:00,coding,16,data-pipeline,GitHub
+DEV005,2026-12-02T03:19:00,ci_alert,20,cognistream-api,GitHub
+DEV005,2026-12-02T03:34:00,coding,11,cognistream-api,GitHub
+DEV005,2026-12-02T03:50:00,slack_message,18,cognistream-dashboard,Jira
+DEV005,2026-12-02T03:59:00,slack_message,15,cognistream-api,Jira
+DEV005,2026-12-02T04:09:00,slack_message,17,cognistream-dashboard,GitHub
+DEV005,2026-12-02T04:19:00,coding,16,data-pipeline,VS Code
+DEV005,2026-12-02T04:35:00,break,17,cognistream-api,GitHub
+DEV005,2026-12-02T04:52:00,break,18,data-pipeline,Jira
+DEV005,2026-12-02T05:10:00,slack_message,15,data-pipeline,Jira
+DEV005,2026-12-02T05:30:00,coding,20,cognistream-api,GitHub
+DEV005,2026-12-02T05:44:00,coding,9,data-pipeline,Slack
+DEV005,2026-12-02T05:54:00,code_review,20,data-pipeline,Jira
+DEV005,2026-12-02T06:02:00,slack_message,10,data-pipeline,Slack
+DEV005,2026-12-02T06:08:00,meeting,16,data-pipeline,GitHub
+DEV005,2026-12-02T06:26:00,coding,28,data-pipeline,GitHub
+DEV005,2026-12-02T06:40:00,ci_alert,3,cognistream-dashboard,Slack
+DEV005,2026-12-02T06:56:00,ci_alert,4,cognistream-dashboard,VS Code
+DEV005,2026-12-02T07:08:00,coding,25,data-pipeline,Slack
+DEV005,2026-12-02T07:26:00,coding,6,cognistream-api,GitHub
+DEV005,2026-12-02T07:32:00,slack_message,19,cognistream-dashboard,GitHub
+DEV005,2026-12-02T07:47:00,break,11,cognistream-dashboard,Slack
+DEV005,2026-12-02T07:55:00,coding,26,cognistream-dashboard,VS Code
+DEV005,2026-12-02T08:08:00,ci_alert,6,data-pipeline,GitHub
+DEV005,2026-12-02T08:20:00,coding,12,cognistream-api,Jira
+DEV005,2026-12-02T08:40:00,coding,22,cognistream-dashboard,Jira
+DEV005,2026-12-02T08:57:00,commit,22,cognistream-api,Jira
+DEV005,2026-12-02T09:10:00,slack_message,30,cognistream-dashboard,Jira
+DEV005,2026-12-02T09:30:00,coding,2,data-pipeline,VS Code
+DEV005,2026-12-02T09:49:00,slack_message,24,cognistream-dashboard,VS Code
+DEV005,2026-12-02T10:06:00,coding,15,cognistream-api,Jira
+DEV005,2026-12-02T10:19:00,coding,11,cognistream-dashboard,GitHub
+DEV005,2026-12-02T10:39:00,code_review,30,data-pipeline,VS Code
+DEV005,2026-12-02T10:45:00,coding,27,cognistream-dashboard,VS Code
+DEV005,2026-12-02T10:53:00,break,7,cognistream-dashboard,Jira
+DEV005,2026-12-02T10:58:00,break,15,cognistream-api,GitHub
