@@ -1,0 +1,6 @@
+developer_id,total_events,coding_events,coding_minutes,slack_messages,meeting_events,commits,code_reviews,ci_alerts,break_events
+DEV001,120,58,977,23,5,7,11,9,7
+DEV002,120,48,755,19,5,12,15,9,12
+DEV003,120,64,1150,12,9,11,6,8,10
+DEV004,120,50,849,22,6,13,11,7,11
+DEV005,120,58,967,20,7,9,8,5,13
