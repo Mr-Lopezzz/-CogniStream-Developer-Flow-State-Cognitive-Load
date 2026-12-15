@@ -1,0 +1,6 @@
+developer_id,total_events,coding_events,coding_minutes,slack_messages,meeting_events,commits,code_reviews,ci_alerts,break_events,context_switches,slack_related_switches,meeting_related_switches,context_switch_rate,cognitive_load_indicator,load_category,potential_flow_blocks,flow_coding_minutes,flow_block_rate
+DEV001,120,58,977,23,5,7,11,9,7,82,37,9,68.33,64.79,Moderate,2,252,1.67
+DEV002,120,48,755,19,5,12,15,9,12,100,34,10,83.33,71.24,High,0,0,0.0
+DEV003,120,64,1150,12,9,11,6,8,10,75,24,18,62.5,61.25,Moderate,2,351,1.67
+DEV004,120,50,849,22,6,13,11,7,11,93,38,11,77.5,71.67,High,0,0,0.0
+DEV005,120,58,967,20,7,9,8,5,13,81,32,14,67.5,65.42,Moderate,1,110,0.83

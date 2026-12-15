@@ -1,0 +1,6 @@
+developer_id,total_events,context_switches,slack_related_switches,meeting_related_switches
+DEV001,120,82,37,9
+DEV002,120,100,34,10
+DEV003,120,75,24,18
+DEV004,120,93,38,11
+DEV005,120,81,32,14
