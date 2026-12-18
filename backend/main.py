@@ -37,14 +37,12 @@ def home():
         "version": "1.0.0"
     }
 
-
 @app.get("/health")
 def health_check():
     return {
         "status": "healthy",
         "service": "CogniStream API"
     }
-
 
 @app.get("/api/developers")
 def get_developers():
@@ -61,7 +59,6 @@ def get_developers():
         "total_developers": df.height,
         "developers": df.to_dicts()
     }
-
 
 @app.get("/api/developers/{developer_id}")
 def get_developer(developer_id: str):
